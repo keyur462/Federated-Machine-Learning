@@ -268,7 +268,3 @@ New experiments run 50 rounds. Existing alpha=0.5 results are loaded directly fr
 6. Hsieh et al. (2020). Quagmire: Non-IID Data Heterogeneity in Federated Learning. ICML 2020 Workshop. https://arxiv.org/abs/2006.06952
 
 ---
-
-## AI Disclosure
-
-This project used Claude (Anthropic) as a writing assistance tool for document formatting and grammar refinement. All algorithm implementations were coded and executed independently by the author on a personal GPU workstation. All experimental results, timing data, performance plots, and statistical analysis are original outputs generated and verified by the author.
