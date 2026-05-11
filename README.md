@@ -9,7 +9,7 @@
 ---
 
 ## Project Overview
-
+ 
 This project implements and benchmarks three federated learning algorithms from an HPML perspective. All three are implemented in Python with PyTorch on CUDA GPU, evaluated on CIFAR-10 with non-IID data distributions across 100 simulated clients.
 
 A non-IID sensitivity analysis is also included — running all three algorithms at Dirichlet alpha = 0.1, 0.5, and 1.0 to understand how data heterogeneity affects algorithm selection.
