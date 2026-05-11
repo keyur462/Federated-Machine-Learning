@@ -264,5 +264,3 @@ New experiments run 50 rounds. Existing alpha=0.5 results are loaded directly fr
 5. Li et al. (2020). On the Convergence of FedAvg on Non-IID Data. ICLR 2020. https://arxiv.org/abs/1907.02189
 
 6. Hsieh et al. (2020). Quagmire: Non-IID Data Heterogeneity in Federated Learning. ICML 2020 Workshop. https://arxiv.org/abs/2006.06952
-
----
