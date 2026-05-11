@@ -6,8 +6,6 @@
 **Instructor:** Dr. Sushil Prasad  
 **University:** University of Texas at San Antonio (UTSA)  
 **Semester:** Spring 2026  
-**Local Path:** `D:\Master\HML\Federated ML Term Project`
-
 ---
 
 ## Project Overview
