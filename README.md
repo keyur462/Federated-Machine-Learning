@@ -7,7 +7,6 @@
 **University:** University of Texas at San Antonio (UTSA)  
 **Semester:** Spring 2026  
 ---
-
 ## Project Overview
  
 This project implements and benchmarks three federated learning algorithms from an HPML perspective. All three are implemented in Python with PyTorch on CUDA GPU, evaluated on CIFAR-10 with non-IID data distributions across 100 simulated clients.
